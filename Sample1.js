@@ -1,3 +1,3 @@
 function showMessage(){
-  console.log("Show Message Function was created in Online GitHub")
+  console.log("Show Message Function Created")
 }
